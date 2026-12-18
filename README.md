@@ -20,7 +20,4 @@ The notes are posted here as each week of the course is taught.
 
 *Notes by Ryan Bradshaw, based on earlier notes by Jonathan Doyle and Tanmay Deshpande.
 The notes and pages are licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
-and the code under MIT, except Lectures 8–11, which adapt material from Miller and Ranum's
-[*Problem Solving with Algorithms and Data Structures using Python*](https://runestone.academy/ns/books/published/pythonds/index.html)
-and are licensed under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/):
-see the [licence](https://github.com/selkirk-cpsc/cpsc101-course/blob/main/LICENSE.md).*
+and the code under MIT: see the [licence](https://github.com/selkirk-cpsc/cpsc101-course/blob/main/LICENSE.md).*
