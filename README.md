@@ -1,8 +1,14 @@
 # CPSC 101: Programming II (Python)
 
-**[Course info](https://selkirk-cpsc.github.io/cpsc101-course/course/) · [Schedule](https://selkirk-cpsc.github.io/cpsc101-course/schedule/) · [Demos](https://selkirk-cpsc.github.io/cpsc101-course/demos/) · [Code](https://selkirk-cpsc.github.io/cpsc101-course/code/) · [Setting up Python](https://selkirk-cpsc.github.io/cpsc101-course/setup/)**
+**[Demos](https://selkirk-cpsc.github.io/cpsc101-course/demos/) · [Code](https://selkirk-cpsc.github.io/cpsc101-course/code/) · [Setting up Python](https://selkirk-cpsc.github.io/cpsc101-course/setup/)**
 
-Assignments, labs, the project, grades and all due dates are on [Moodle](https://learn.selkirk.ca/).
+The course outline, schedule, assignments, labs, project, grades and all due dates are on
+[Moodle](https://learn.selkirk.ca/). If this site ever disagrees with Moodle, Moodle is right.
+
+CPSC 101 builds on introductory programming (CPSC 100) to develop well-structured,
+object-oriented software in Python. Topics include classes, inheritance, polymorphism,
+exception handling, file I/O, recursion, array lists, linked lists, stacks, queues,
+searching and sorting.
 
 Lecture notes for CPSC 101 at Selkirk College. Each part of a lecture is
 written out as a page you can read top to bottom, with the code, its real
