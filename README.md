@@ -14,7 +14,10 @@ well worth a visit: paste in any of your own code and watch it run.
 
 ## Lecture Notes
 
-The notes are posted here as each week of the course is taught.
+### Lecture 1
+
+- [Part 1: Orientation](https://selkirk-cpsc.github.io/cpsc101-course/lectures/lecture01-part1/)
+- [Part 2: Python Basics](https://selkirk-cpsc.github.io/cpsc101-course/lectures/lecture01-part2/)
 
 ---
 
