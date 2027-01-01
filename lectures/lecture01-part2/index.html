@@ -422,79 +422,6 @@ class="sourceCode python"><code class="sourceCode python"><span id="cb11-1"><a h
 <span id="cb11-4"><a href="#cb11-4" aria-hidden="true" tabindex="-1"></a>sentence <span class="op">=</span> <span class="st">&quot;Python is fun!&quot;</span></span></code></pre></div>
 <p>For now, just be consistent (many people prefer double quotes).</p>
 </section>
-<section id="string-public-interface" class="level3">
-<h3>String: Public Interface</h3>
-<p>Because strings are <strong>immutable</strong>, all operations either
-read from the string or produce a <strong>new</strong> string; nothing
-ever modifies the original.</p>
-<table>
-<thead>
-<tr class="header">
-<th>Operation</th>
-<th>Syntax</th>
-<th>Description</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td>Access character</td>
-<td><code>s[i]</code></td>
-<td>Character at index <code>i</code></td>
-</tr>
-<tr class="even">
-<td>Length</td>
-<td><code>len(s)</code></td>
-<td>Number of characters</td>
-</tr>
-<tr class="odd">
-<td>Slice</td>
-<td><code>s[start:end]</code></td>
-<td>Sub-string from <code>start</code> to <code>end-1</code></td>
-</tr>
-<tr class="even">
-<td>Concatenate</td>
-<td><code>s1 + s2</code></td>
-<td>Join two strings into a new string</td>
-</tr>
-<tr class="odd">
-<td>Repeat</td>
-<td><code>s * n</code></td>
-<td>New string with <code>s</code> repeated <code>n</code> times</td>
-</tr>
-<tr class="even">
-<td>Membership</td>
-<td><code>x in s</code></td>
-<td><code>True</code> if <code>x</code> is a sub-string of
-<code>s</code></td>
-</tr>
-<tr class="odd">
-<td>Iterate</td>
-<td><code>for c in s:</code></td>
-<td>Loop over characters one at a time</td>
-</tr>
-<tr class="even">
-<td>Case</td>
-<td><code>s.upper()</code> / <code>s.lower()</code></td>
-<td>New string in upper or lower case</td>
-</tr>
-<tr class="odd">
-<td>Strip</td>
-<td><code>s.strip()</code></td>
-<td>New string with leading/trailing whitespace removed</td>
-</tr>
-<tr class="even">
-<td>Replace</td>
-<td><code>s.replace(old, new)</code></td>
-<td>New string with all occurrences of <code>old</code> swapped for
-<code>new</code></td>
-</tr>
-</tbody>
-</table>
-<blockquote>
-<p>Notice there is no <code>s[i] = x</code>: that would require
-mutation, which strings do not support.</p>
-</blockquote>
-</section>
 <section id="indexing-accessing-characters" class="level3">
 <h3>Indexing (Accessing Characters)</h3>
 <p>String positions (indices) start at 0.</p>
@@ -656,6 +583,8 @@ class="sourceCode python"><code class="sourceCode python"><span id="cb22-1"><a h
 <span id="cb22-4"><a href="#cb22-4" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(s) <span class="co"># &quot;Hello World&quot; &lt;--- s doesn&#39;t change</span></span></code></pre></div>
 <div class="runoutput"><div class="run-label">Output</div><pre class="terminal">Hello World</pre></div>
 
+<p>You don’t need to memorise the next two methods. Know that they
+exist, and look them up when you need them.</p>
 </section>
 <section id="strip-remove-leading-and-trailing-whitespace"
 class="level4">
@@ -700,6 +629,80 @@ Next year: 2026</pre></div>
 <p><strong>Remark:</strong> <code>{grade:.1f}</code> does the job of
 <code>%.1f</code> in C’s <code>printf</code>. f-strings are the usual
 way to build output in Python, and we use them from here on.</p>
+</section>
+<section id="string-public-interface" class="level3">
+<h3>String: Public Interface</h3>
+<p>Recall the <strong>public interface</strong> from CPSC 100: what you
+need to know to <em>use</em> something. This table is the string’s, and
+a recap of this section. Each operation either reads from the string or
+makes a <strong>new</strong> string.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Operation</th>
+<th>Syntax</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Access character</td>
+<td><code>s[i]</code></td>
+<td>Character at index <code>i</code></td>
+</tr>
+<tr class="even">
+<td>Length</td>
+<td><code>len(s)</code></td>
+<td>Number of characters</td>
+</tr>
+<tr class="odd">
+<td>Slice</td>
+<td><code>s[start:end]</code></td>
+<td>Sub-string from <code>start</code> to <code>end-1</code></td>
+</tr>
+<tr class="even">
+<td>Concatenate</td>
+<td><code>s1 + s2</code></td>
+<td>Join two strings into a new string</td>
+</tr>
+<tr class="odd">
+<td>Repeat</td>
+<td><code>s * n</code></td>
+<td>New string with <code>s</code> repeated <code>n</code> times</td>
+</tr>
+<tr class="even">
+<td>Membership</td>
+<td><code>x in s</code></td>
+<td><code>True</code> if <code>x</code> is a sub-string of
+<code>s</code></td>
+</tr>
+<tr class="odd">
+<td>Iterate</td>
+<td><code>for c in s:</code></td>
+<td>Loop over characters one at a time</td>
+</tr>
+<tr class="even">
+<td>Case</td>
+<td><code>s.upper()</code> / <code>s.lower()</code></td>
+<td>New string in upper or lower case</td>
+</tr>
+<tr class="odd">
+<td>Strip</td>
+<td><code>s.strip()</code></td>
+<td>New string with leading/trailing whitespace removed</td>
+</tr>
+<tr class="even">
+<td>Replace</td>
+<td><code>s.replace(old, new)</code></td>
+<td>New string with all occurrences of <code>old</code> swapped for
+<code>new</code></td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p>Notice there is no <code>s[i] = x</code>: that would require
+mutation, which strings do not support.</p>
+</blockquote>
 </section>
 </section>
 <section id="control-flow" class="level2">
@@ -1020,41 +1023,6 @@ matters: comparing <code>n &gt; None</code> would raise a
 <p>If <code>numbers</code> is empty, the loop never runs and
 <code>largest</code> stays <code>None</code>, which correctly means
 “there is no largest value”.</p>
-</section>
-<section id="pitfall-if-not-x-vs-if-x-is-none" class="level4">
-<h4>Pitfall: <code>if not x</code> vs <code>if x is None</code></h4>
-<p>In a condition, <code>None</code>, <code>0</code>, <code>0.0</code>,
-<code>""</code> (empty string), and <code>[]</code> (empty list) all
-count as <code>False</code>.</p>
-<p>That makes <code>if not x:</code> a tempting shortcut for “is
-<code>x</code> empty?”, but it cannot tell <code>None</code> apart from
-a real <code>0</code>:</p>
-<div class="sourceCode" id="cb41"><pre
-class="sourceCode python"><code class="sourceCode python"><span id="cb41-1"><a href="#cb41-1" aria-hidden="true" tabindex="-1"></a>numbers <span class="op">=</span> [<span class="dv">0</span>, <span class="dv">3</span>, <span class="dv">5</span>]</span>
-<span id="cb41-2"><a href="#cb41-2" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb41-3"><a href="#cb41-3" aria-hidden="true" tabindex="-1"></a>first_even <span class="op">=</span> <span class="va">None</span></span>
-<span id="cb41-4"><a href="#cb41-4" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb41-5"><a href="#cb41-5" aria-hidden="true" tabindex="-1"></a><span class="cf">for</span> n <span class="kw">in</span> numbers:</span>
-<span id="cb41-6"><a href="#cb41-6" aria-hidden="true" tabindex="-1"></a>    <span class="cf">if</span> n <span class="op">%</span> <span class="dv">2</span> <span class="op">==</span> <span class="dv">0</span>:</span>
-<span id="cb41-7"><a href="#cb41-7" aria-hidden="true" tabindex="-1"></a>        first_even <span class="op">=</span> n</span>
-<span id="cb41-8"><a href="#cb41-8" aria-hidden="true" tabindex="-1"></a>        <span class="cf">break</span></span>
-<span id="cb41-9"><a href="#cb41-9" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb41-10"><a href="#cb41-10" aria-hidden="true" tabindex="-1"></a><span class="cf">if</span> <span class="kw">not</span> first_even:                 <span class="co"># Wrong: 0 also counts as False</span></span>
-<span id="cb41-11"><a href="#cb41-11" aria-hidden="true" tabindex="-1"></a>    <span class="bu">print</span>(<span class="st">&quot;not: No even numbers found&quot;</span>)</span>
-<span id="cb41-12"><a href="#cb41-12" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb41-13"><a href="#cb41-13" aria-hidden="true" tabindex="-1"></a><span class="cf">if</span> first_even <span class="kw">is</span> <span class="va">None</span>:             <span class="co"># Right: only None matches</span></span>
-<span id="cb41-14"><a href="#cb41-14" aria-hidden="true" tabindex="-1"></a>    <span class="bu">print</span>(<span class="st">&quot;is None: No even numbers found&quot;</span>)</span>
-<span id="cb41-15"><a href="#cb41-15" aria-hidden="true" tabindex="-1"></a><span class="cf">else</span>:</span>
-<span id="cb41-16"><a href="#cb41-16" aria-hidden="true" tabindex="-1"></a>    <span class="bu">print</span>(<span class="st">&quot;is None: First even:&quot;</span>, first_even)</span></code></pre></div>
-<div class="runoutput"><div class="run-label">Output</div><pre class="terminal">not: No even numbers found
-is None: First even: 0</pre></div>
-
-<p><strong>Rule of thumb:</strong> when a variable may hold
-<code>None</code>, test it with <code>is None</code> or
-<code>is not None</code>, never with <code>if not x</code>.</p>
-<p><code>==</code> asks <em>“same value?”</em> while <code>is</code>
-asks <em>“same object?”</em>. There is only one <code>None</code>
-object, so <code>x is None</code> checks exactly what we mean.</p>
 </section>
 </section>
 </section>
